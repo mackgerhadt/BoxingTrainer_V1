@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.boxingtrainer.app"
+    namespace = "example.boxingtrainer.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.boxingtrainer.app"
+        applicationId = "example.boxingtrainer.app"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
